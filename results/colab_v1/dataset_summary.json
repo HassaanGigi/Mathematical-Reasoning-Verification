@@ -1,0 +1,12 @@
+{
+    "total_unique_problems": 11282,
+    "total_candidates_extracted": 1046359,
+    "class_distribution": {
+        "1": 678195,
+        "0": 106023,
+        "-1": 262141
+    },
+    "train_size": 6000,
+    "val_size": 1000,
+    "test_size": 1500
+}

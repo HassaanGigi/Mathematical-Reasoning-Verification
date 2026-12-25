@@ -1,0 +1,380 @@
+[
+    {
+        "model": "Logistic Regression",
+        "configuration": "Original TF-IDF",
+        "accuracy": 0.5113333333333333,
+        "macro_precision": 0.3680059692818342,
+        "macro_recall": 0.3710256473152933,
+        "macro_f1": 0.36833423743536103,
+        "confusion_matrix": [
+            [
+                98,
+                51,
+                232
+            ],
+            [
+                36,
+                30,
+                90
+            ],
+            [
+                205,
+                119,
+                639
+            ]
+        ],
+        "train_time_sec": 5.312071978999938,
+        "inference_time_sec": 0.9557582820000334
+    },
+    {
+        "model": "Random Forest",
+        "configuration": "Original TF-IDF",
+        "accuracy": 0.642,
+        "macro_precision": 0.214,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.26065773447015833,
+        "confusion_matrix": [
+            [
+                0,
+                0,
+                381
+            ],
+            [
+                0,
+                0,
+                156
+            ],
+            [
+                0,
+                0,
+                963
+            ]
+        ],
+        "train_time_sec": 12.664916458999869,
+        "inference_time_sec": 0.5262505139999121
+    },
+    {
+        "model": "Gradient Boosting",
+        "configuration": "Original TF-IDF",
+        "accuracy": 0.628,
+        "macro_precision": 0.29814814814814816,
+        "macro_recall": 0.33346688361774096,
+        "macro_f1": 0.2788137000120305,
+        "confusion_matrix": [
+            [
+                14,
+                2,
+                365
+            ],
+            [
+                9,
+                0,
+                147
+            ],
+            [
+                33,
+                2,
+                928
+            ]
+        ],
+        "train_time_sec": 39.34050193600001,
+        "inference_time_sec": 8.717555755000149
+    },
+    {
+        "model": "Decision Tree",
+        "configuration": "Original TF-IDF",
+        "accuracy": 0.6146666666666667,
+        "macro_precision": 0.4040451418500199,
+        "macro_recall": 0.34472593783433436,
+        "macro_f1": 0.3135774697095545,
+        "confusion_matrix": [
+            [
+                45,
+                1,
+                335
+            ],
+            [
+                13,
+                1,
+                142
+            ],
+            [
+                85,
+                2,
+                876
+            ]
+        ],
+        "train_time_sec": 4.317959526000095,
+        "inference_time_sec": 0.3538056659999711
+    },
+    {
+        "model": "Logistic Regression",
+        "configuration": "PCA Reduced",
+        "accuracy": 0.6313333333333333,
+        "macro_precision": 0.3269781794137095,
+        "macro_recall": 0.34577258839529795,
+        "macro_f1": 0.3047543297658015,
+        "confusion_matrix": [
+            [
+                34,
+                0,
+                347
+            ],
+            [
+                20,
+                0,
+                136
+            ],
+            [
+                50,
+                0,
+                913
+            ]
+        ],
+        "train_time_sec": 3.6160124170000927,
+        "inference_time_sec": 0.6435002949999671
+    },
+    {
+        "model": "Random Forest",
+        "configuration": "PCA Reduced",
+        "accuracy": 0.628,
+        "macro_precision": 0.31719298245614036,
+        "macro_recall": 0.3382256345682646,
+        "macro_f1": 0.29018631167533576,
+        "confusion_matrix": [
+            [
+                23,
+                0,
+                358
+            ],
+            [
+                8,
+                0,
+                148
+            ],
+            [
+                44,
+                0,
+                919
+            ]
+        ],
+        "train_time_sec": 5.977144077000048,
+        "inference_time_sec": 0.24686795999991773
+    },
+    {
+        "model": "Gradient Boosting",
+        "configuration": "PCA Reduced",
+        "accuracy": 0.6293333333333333,
+        "macro_precision": 0.3270198794235639,
+        "macro_recall": 0.34526291690174243,
+        "macro_f1": 0.30535776906123796,
+        "confusion_matrix": [
+            [
+                35,
+                0,
+                346
+            ],
+            [
+                21,
+                0,
+                135
+            ],
+            [
+                51,
+                3,
+                909
+            ]
+        ],
+        "train_time_sec": 17.593995004999897,
+        "inference_time_sec": 1.0501132199999574
+    },
+    {
+        "model": "Decision Tree",
+        "configuration": "PCA Reduced",
+        "accuracy": 0.592,
+        "macro_precision": 0.30644877474045,
+        "macro_recall": 0.33592529905724405,
+        "macro_f1": 0.3104327331122957,
+        "confusion_matrix": [
+            [
+                54,
+                6,
+                321
+            ],
+            [
+                42,
+                0,
+                114
+            ],
+            [
+                110,
+                19,
+                834
+            ]
+        ],
+        "train_time_sec": 2.0093107310001415,
+        "inference_time_sec": 0.1751901039999666
+    },
+    {
+        "model": "LSTM",
+        "configuration": "Neural Vectorized",
+        "accuracy": 0.642,
+        "macro_precision": 0.214,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.26065773447015833,
+        "confusion_matrix": [
+            [
+                0,
+                0,
+                381
+            ],
+            [
+                0,
+                0,
+                156
+            ],
+            [
+                0,
+                0,
+                963
+            ]
+        ],
+        "train_time_sec": 1.0595607320001363,
+        "inference_time_sec": 0.046532434000027934
+    },
+    {
+        "model": "CNN",
+        "configuration": "Neural Vectorized",
+        "accuracy": 0.642,
+        "macro_precision": 0.214,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.26065773447015833,
+        "confusion_matrix": [
+            [
+                0,
+                0,
+                381
+            ],
+            [
+                0,
+                0,
+                156
+            ],
+            [
+                0,
+                0,
+                963
+            ]
+        ],
+        "train_time_sec": 0.9197141980000652,
+        "inference_time_sec": 0.043750354999929186
+    },
+    {
+        "model": "Encoder-only Transformer",
+        "configuration": "Neural Vectorized",
+        "accuracy": 0.6386666666666667,
+        "macro_precision": 0.2878008793501751,
+        "macro_recall": 0.33266013087927876,
+        "macro_f1": 0.26313083819196287,
+        "confusion_matrix": [
+            [
+                2,
+                0,
+                379
+            ],
+            [
+                0,
+                0,
+                156
+            ],
+            [
+                7,
+                0,
+                956
+            ]
+        ],
+        "train_time_sec": 1.3000528919999397,
+        "inference_time_sec": 0.07231179400014298
+    },
+    {
+        "model": "Decoder-only Transformer",
+        "configuration": "Neural Vectorized",
+        "accuracy": 0.6293333333333333,
+        "macro_precision": 0.31142417036804404,
+        "macro_recall": 0.33627416510630875,
+        "macro_f1": 0.2842031270517144,
+        "confusion_matrix": [
+            [
+                18,
+                0,
+                363
+            ],
+            [
+                7,
+                0,
+                149
+            ],
+            [
+                37,
+                0,
+                926
+            ]
+        ],
+        "train_time_sec": 1.3251426490000995,
+        "inference_time_sec": 0.06719746800013127
+    },
+    {
+        "model": "Encoder-Decoder Transformer",
+        "configuration": "Neural Vectorized",
+        "accuracy": 0.642,
+        "macro_precision": 0.214,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.26065773447015833,
+        "confusion_matrix": [
+            [
+                0,
+                0,
+                381
+            ],
+            [
+                0,
+                0,
+                156
+            ],
+            [
+                0,
+                0,
+                963
+            ]
+        ],
+        "train_time_sec": 2.1217993449999994,
+        "inference_time_sec": 0.10378573699995286
+    },
+    {
+        "model": "Majority Class Baseline",
+        "configuration": "Baseline",
+        "accuracy": 0.642,
+        "macro_precision": 0.214,
+        "macro_recall": 0.3333333333333333,
+        "macro_f1": 0.26065773447015833,
+        "confusion_matrix": [
+            [
+                0,
+                0,
+                381
+            ],
+            [
+                0,
+                0,
+                156
+            ],
+            [
+                0,
+                0,
+                963
+            ]
+        ],
+        "train_time_sec": 0.001,
+        "inference_time_sec": 0.001
+    }
+]

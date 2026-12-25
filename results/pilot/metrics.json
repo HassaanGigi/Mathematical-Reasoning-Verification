@@ -1,0 +1,106 @@
+{
+  "counts": {
+    "train": {
+      "1": 657776,
+      "0": 103154,
+      "-1": 254091
+    },
+    "test": {
+      "1": 20419,
+      "-1": 8050,
+      "0": 2869
+    }
+  },
+  "problem_counts": {
+    "train": 10835,
+    "test": 458
+  },
+  "overlap": 0,
+  "train": 6000,
+  "test": 1500,
+  "sample_train": {
+    "1": 3860,
+    "-1": 1505,
+    "0": 635
+  },
+  "sample_test": {
+    "1": 963,
+    "-1": 406,
+    "0": 131
+  },
+  "variance": 0.38532767100032583,
+  "results": [
+    {
+      "model": "Logistic regression",
+      "features": "TF-IDF",
+      "accuracy": 0.6266666666666667,
+      "precision": 0.3467843631778058,
+      "recall": 0.3538647528334928,
+      "f1": 0.32569353846787247,
+      "seconds": 0.2434703220000074
+    },
+    {
+      "model": "Random forest",
+      "features": "TF-IDF",
+      "accuracy": 0.642,
+      "precision": 0.3659767588578871,
+      "recall": 0.3357077209800381,
+      "f1": 0.2684612505753961,
+      "seconds": 0.2878292269999747
+    },
+    {
+      "model": "Gradient boosting",
+      "features": "TF-IDF",
+      "accuracy": 0.642,
+      "precision": 0.214,
+      "recall": 0.3333333333333333,
+      "f1": 0.26065773447015833,
+      "seconds": 4.0694147250000015
+    },
+    {
+      "model": "LightGBM",
+      "features": "TF-IDF",
+      "accuracy": 0.6293333333333333,
+      "precision": 0.34765964596985705,
+      "recall": 0.3514502947309908,
+      "f1": 0.31996814018319397,
+      "seconds": 2.4141372249999904
+    },
+    {
+      "model": "Logistic regression",
+      "features": "SVD-64",
+      "accuracy": 0.64,
+      "precision": 0.3621840463945727,
+      "recall": 0.3441668499676879,
+      "f1": 0.2950716561128975,
+      "seconds": 0.02919466100001955
+    },
+    {
+      "model": "Random forest",
+      "features": "SVD-64",
+      "accuracy": 0.6426666666666667,
+      "precision": 0.38120805369127514,
+      "recall": 0.3360538615130945,
+      "f1": 0.26864605872453406,
+      "seconds": 0.5782110270000089
+    },
+    {
+      "model": "Gradient boosting",
+      "features": "SVD-64",
+      "accuracy": 0.642,
+      "precision": 0.214,
+      "recall": 0.3333333333333333,
+      "f1": 0.26065773447015833,
+      "seconds": 3.4825759010000183
+    },
+    {
+      "model": "LightGBM",
+      "features": "SVD-64",
+      "accuracy": 0.6333333333333333,
+      "precision": 0.4923265807243708,
+      "recall": 0.34082832433111526,
+      "f1": 0.29107913217589193,
+      "seconds": 0.40725351300000057
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+pyspark==3.5.3
+synapseml==1.0.4
+lightgbm
+numpy
+pandas
+pyarrow
+scikit-learn
+torch
+matplotlib

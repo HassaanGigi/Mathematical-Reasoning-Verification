@@ -1,0 +1,6 @@
+{
+    "L": 128,
+    "TF-IDF numFeatures": 2000,
+    "PCA k": 64,
+    "DL epochs": 2
+}
